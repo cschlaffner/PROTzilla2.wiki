@@ -20,7 +20,12 @@ The run class is responsible for knowing the configuration of the run's workflow
 - von/auf plate
 - name_to_index mapping
 
-The History class is mainly responsible for knowing which is the current step and the chosen method, parameters, plots, dropouts and output dataframe of all previous steps. Depending on the set storage mode, it reads the data from memory or disk.  
+The History class is mainly responsible for knowing which is the current step and the chosen method, parameters, plots, dropouts and output dataframe of all previous steps. Depending on the set storage mode, it reads the data from memory or disk. 
+
+### Methods
+Each method receives as an input a dataframe and returns a transformed dataframe together with a DataClass? object, which contains any possible dropouts.
+
+ 
 
 questions: 
 Doesn't it make ore sense for the previous and current df to be in the History class?
