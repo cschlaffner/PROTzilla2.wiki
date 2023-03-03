@@ -1,35 +1,22 @@
 ## PROTZilla
 
-### RunManager
-- multiple runs
-- lazy loading, only creates runs when they are started
-
-The run manager creates, continues and deletes Run objects. It knows how many Run objects exist. 
-
-
 ### Run
-- knows state actual df
-- has a history object
-- ablauf (geplant)
+On the class side, the Run deals with being able to continue runs and starting new ones.
 
-The run class is responsible for knowing the configuration of the run's workflow, as well as the current and previous dataframe. Its history is handled by a History object. 
+On the instance side, the Run deals with making calculations by calling methods to transfrom the current dataframe it holds. 
+It has a history.
+The run class is responsible for knowing the configuration of the run's workflow.
+
 
 ### History
-- List of dicts: location, params, plots, dfs + data class: {index:location;params;plots;df}
-- input/outputs
-- von/auf plate
-- name_to_index mapping
+The History is mainly responsible for knowing the chosen method, parameters, plots, dropouts and output dataframe of all previous steps. Depending on the set storage mode, it reads the data from memory or disk. It also holds the information what outputs were saved by the user during Data Analysis.
 
-The History class is mainly responsible for knowing which is the current step and the chosen method, parameters, plots, dropouts and output dataframe of all previous steps. Depending on the set storage mode, it reads the data from memory or disk. 
 
-### Methods
-Each method receives as an input a dataframe and returns a transformed dataframe together with a DataClass? object, which contains any possible dropouts.
+### Calculation Methods
+Each method receives as an input a dataframe and returns a transformed dataframe together with a dict that contains other outputs specific to the method, such as dropouts or p-values.
 
- 
 
-questions: 
-Doesn't it make ore sense for the previous and current df to be in the History class?
-Where does the calculate method belong?
+Doesn't it make ore sense for the previous dataframe to be in the History class?
 
 
 ## GUI
