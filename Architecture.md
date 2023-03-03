@@ -9,7 +9,7 @@ The run class is responsible for knowing the configuration of the run's workflow
 
 
 ### History
-The History is mainly responsible for knowing the chosen method, parameters, plots, dropouts and output dataframe of all previous steps. Depending on the set storage mode, it reads the data from memory or disk. It also holds the information what outputs were saved by the user during Data Analysis.
+The History is mainly responsible for knowing the chosen method, parameters, plots, output dataframe and specific outputs (e.g. dropouts or p-values) of all previous steps. Depending on the set storage mode, it reads the data from memory or disk. It also holds the information what outputs were saved by the user during Data Analysis.
 
 
 ### Calculation Methods
