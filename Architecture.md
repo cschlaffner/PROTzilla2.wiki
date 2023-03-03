@@ -21,7 +21,4 @@ Doesn't it make ore sense for the previous dataframe to be in the History class?
 
 ## GUI
 
-### Backend?
-
-### Frontend?
-
+The GUI follows Django's MVC architecture. There is an app that is responsible for executing runs and one that is responsible for creating workflows.
