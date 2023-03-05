@@ -3,15 +3,14 @@
 ### Run
 On the class side, the Run deals with being able to continue runs and starting new ones.
 
-On the instance side, the Run deals with making calculations by calling methods to transfrom the current dataframe it holds. 
+On the instance side, the Run deals with making calculations by calling methods to transform the current dataframe it holds.
 It has a history.
-The run class is responsible for knowing the configuration of the run's workflow.
+The run class is responsible for knowing the configuration of the run's workflow and the current location.
+
 
 
 ### History
 The History is mainly responsible for knowing the chosen method, parameters, plots, output dataframe and specific outputs (e.g. dropouts or p-values) of all previous steps. Depending on the set storage mode, it reads the data from memory or disk. It also holds the information what outputs were saved by the user during Data Analysis.
-
-Should the History contain the previous dataframe?
 
 
 ### Calculation Methods
