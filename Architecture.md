@@ -14,7 +14,7 @@ The History is mainly responsible for knowing the chosen method, parameters, plo
 
 
 ### Calculation Methods
-Each method receives as an input a dataframe and returns a transformed dataframe together with a dict that contains other outputs specific to the method, such as dropouts or p-values.
+Each method receives as an input a dataframe and returns a transformed dataframe together with a dict that contains other outputs specific to the method, such as dropouts, p-values or other values.
 
 
 ## GUI
