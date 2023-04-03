@@ -22,7 +22,7 @@ def by_filter_something():
 * `trace` (_optional_) is the python Exception trace to make it easier to understand what caused the Exception.
 * one message is a dict of level, msg and trace
 
-In an appropriate location return the df, a dict with your usual outputs and a list of all messages/all errors that occurred during the method:
+In an appropriate location return the occurred messages as a list as part of the dict:
 ```
 return intensity_df, dict(
             filtered_protein_list=None,
