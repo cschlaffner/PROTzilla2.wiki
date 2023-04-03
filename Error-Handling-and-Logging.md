@@ -19,10 +19,10 @@ def by_filter_something():
 
 * `level`: Determines the priority, currently implemented are: `ERROR`, `WARNING` and `INFO` (all levels but the `DEBUG` level that map directly between Django messages framework and logging module). Ideally, our styling will reflect the different levels. It should be possible to add new levels if needed (see [django docu](https://docs.djangoproject.com/en/4.1/ref/contrib/messages/), [this post](https://stackoverflow.com/questions/2183233/how-to-add-a-custom-loglevel-to-pythons-logging-facility/35804945#35804945), don't forget the mapping in `constants/logging.py`).
 * `msg` is the message that gets printed in the console and shown in the frontend.
-* `trace` is the python Exception trace to make it easier to understand what caused the Exception.
+* `trace` (_optional_) is the python Exception trace to make it easier to understand what caused the Exception.
 * one message is a dict of level, msg and trace
 
-In an appropriate location return the df,a dict with your usual outputs and a list of all messages/all errors that occurred during the method:
+In an appropriate location return the df, a dict with your usual outputs and a list of all messages/all errors that occurred during the method:
 ```
 return intensity_df, dict(
             filtered_protein_list=None,
