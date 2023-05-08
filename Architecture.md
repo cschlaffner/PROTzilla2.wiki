@@ -7,7 +7,7 @@ This folder contains the backend where calculations happen, plots are created, w
 
 On the class side, the Run deals with being able to continue runs and starting new ones.
 
-On the instance side, the Run deals with making calculations by calling methods that return a dataframe and other outputs (importing, preprocessing) or just a dict of outputs (analysis, integration). It also creates plots that belong to another same step (preprocessing) or are a step on their own (analysis, integration) and exports them.
+On the instance side, the Run deals with making calculations by calling methods that return a dataframe and other outputs (importing, data preprocessing) or just a dict of outputs (data analysis, data integration). It also creates plots that belong to another same step (preprocessing) or are a step on their own (analysis, integration) and exports them.
 Workflow manipulation is also handled in the Run. The run class is responsible for knowing the configuration of the run's workflow and the current location.
 Each run has a History, which holds the previous results that get added when `next` gets called.
 
@@ -18,7 +18,11 @@ The History is mainly responsible for knowing the chosen method, parameters, plo
 
 
 ### PROTzilla2/protzilla/importing
+This folder contains the methods used for importing mass spectrometry data and metadata. Its methods have the same signature as data preprocessing.
+
 ### PROTzilla2/protzilla/data_preprocessing
+This folder contains
+
 ### PROTzilla2/protzilla/data_analysis
 Each method receives as an input a dataframe and returns a transformed dataframe together with a dict that contains other outputs specific to the method, such as dropouts, p-values or other values.
 
