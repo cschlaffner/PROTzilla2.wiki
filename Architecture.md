@@ -7,7 +7,7 @@ This folder contains the backend where calculations happen, plots are created, w
 
 On the class side, the Run deals with being able to continue runs and starting new ones.
 
-On the instance side, the Run deals with making calculations by calling methods that return a dataframe and other outputs (importing, data preprocessing) or just a dict of outputs (data analysis, data integration). It also creates plots that belong to another same step (preprocessing) or are a step on their own (analysis, integration) and exports them.
+On the instance side, the Run deals with making calculations by calling methods that return a dataframe and other outputs in a dict (importing, data preprocessing) or just a dict of outputs (data analysis, data integration). It also creates plots that belong to another same step (preprocessing) or are a step on their own (analysis, integration) and exports them.
 Workflow manipulation is also handled in the Run. The run class is responsible for knowing the configuration of the run's workflow and the current location.
 Each run has a History, which holds the previous results that get added when `next` gets called.
 
