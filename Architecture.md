@@ -18,15 +18,14 @@ The History is mainly responsible for knowing the chosen method, parameters, plo
 
 
 ### PROTzilla2/protzilla/importing
-This folder contains the methods used for importing mass spectrometry data and metadata. Its methods have the same signature as data preprocessing.
+This folder contains the methods used for importing mass spectrometry data and metadata. Its methods have the same signature as data preprocessing, returning a protein intensities dataframe and a dict of other outputs.
 
 ### PROTzilla2/protzilla/data_preprocessing
-This folder contains
+This folder contains the methods for filtering, imputation, normalisation, outlier detection and methods to create the corresponding plots. Its methods have the same signature as importing, receiving an input a dataframe and returning a transformed dataframe together with a dict that contains other outputs specific to the method, such as dropouts, p-values or other values. The dataframe that is used as input is the output of the previous importing/data preprocessing step.
 
 ### PROTzilla2/protzilla/data_analysis
-Each method receives as an input a dataframe and returns a transformed dataframe together with a dict that contains other outputs specific to the method, such as dropouts, p-values or other values.
+This folder contains methods that are used to analyse the outputs of the data preprocessing section and previous data analysis steps. Always using the previous output dataframe as input gets replaced by naming the steps that should be used and choosing the right output. Methods also do not have to return a dataframe, but return dataframes together with other outputs in the dictonary.
 
-
-## GUI
+## PROTzilla2/ui/runs
 
 The GUI follows Django's MVC architecture. There is an app that is responsible for executing runs and one that is responsible for creating workflows.
