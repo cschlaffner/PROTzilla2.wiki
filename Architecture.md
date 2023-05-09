@@ -1,4 +1,4 @@
-## PROTzilla2/protzilla
+# PROTzilla2/protzilla
 
 This folder contains the backend where calculations happen, plots are created, workflows can be automatically executed with the runner. It should be usable on it's own, without the Django GUI.
 
