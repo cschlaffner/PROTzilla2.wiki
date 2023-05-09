@@ -17,6 +17,11 @@ Each run has a History, which holds the previous results that get added when `ne
 The History is mainly responsible for knowing the chosen method, parameters, plots, output dataframe and specific outputs (e.g. dropouts or p-values) of all previous steps. Depending on the set storage mode, it returns the data from memory or disk when they are requested. It also holds the information what outputs were saved by the user during Data Analysis.
 
 
+## Calculation methods
+
+The three folders below each represent a section. Each file in these folders represents a step. In a file there is a function for each method.
+
+
 ### PROTzilla2/protzilla/importing
 This folder contains the methods used for importing mass spectrometry data and metadata. Its methods have the same signature as data preprocessing, returning a protein intensities dataframe and a dict of other outputs.
 
@@ -25,7 +30,3 @@ This folder contains the methods for filtering, imputation, normalisation, outli
 
 ### PROTzilla2/protzilla/data_analysis
 This folder contains methods that are used to analyse the outputs of the data preprocessing section and previous data analysis steps. Always using the previous output dataframe as input gets replaced by naming the steps that should be used and choosing the right output as input. Methods also do not have to return a dataframe, but return dataframes together with other outputs in the dictonary.
-
-## PROTzilla2/ui/runs
-
-The GUI follows Django's MVC architecture. There is an app that is responsible for executing runs and one that is responsible for creating workflows.
