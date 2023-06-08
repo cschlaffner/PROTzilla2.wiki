@@ -48,4 +48,4 @@ To adjust the logging-level modify `protzilla_logging_level` to your liking.
 ###  UI
 
 The Django-logger also uses the `ProtzillaLoggingHandler`-Class. It's logging is specified in `ui/main/settings.py::LOGGING`.
-It, as well, is configured with level INFO. This can be adjusted in `ui/main/settings.py::LOGGING` but only set the severity for Django itself. If you want PROTzilla to be more verbose, refere to the section Console Logging::PROTzilla in this same file.
+It, as well, is configured with level INFO. This can be adjusted in `ui/main/settings.py::LOGGING` but only set the severity for Django itself. If you want PROTzilla to be more verbose, refere to the section `Console Logging::PROTzilla` in this same file.
