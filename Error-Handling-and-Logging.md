@@ -43,8 +43,9 @@ PROTzilla provides a unified logger with identical formatting for the Django-Web
 It can be imported and used anywhere within PROTzilla by `from protzilla.constants.logging import logger` and calling logger.debug(<msg>), logger.info(<msg>), logger.warning(<msg>), logger.error(<msg>), logger.critical(<msg>).
 
 The logger is defined and configured at the bottom of the file `logging.py` as `logger`; by default with level INFO. Therefore, all log-messages with severity INFO and higher will be output. As a consequence, debug-logging can (and to a degree should (readable to programmers after you)) be left in the code.
+To adjust the logging-level modify `protzilla_logging_level` to your liking.
 
 ###  UI
 
 The Django-logger also uses the `ProtzillaLoggingHandler`-Class. It's logging is specified in `ui/main/settings.py::LOGGING`.
-It, as well, is configured with level INFO.
+It, as well, is configured with level INFO. This can be adjusted in `ui/main/settings.py::LOGGING` but only set the severity for Django itself. If you want PROTzilla to be more verbose, refere to the section Console Logging::PROTzilla in this same file.
