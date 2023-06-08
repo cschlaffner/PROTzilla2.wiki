@@ -32,3 +32,19 @@ return intensity_df, dict(
 ```
 
 Do not forget to test this behavior e.g. by asserting that certain keywords are in the messages output. For an example in the code see the outlier detection methods.
+
+
+## Console Logging
+
+PROTzilla provides a unified logger with identical formatting for the Django-Webserver logging as well as PRTzillas logging. The styling is defined by the `ProtzillaLoggingHandler`-Class defined in `protzilla/constants/logging`.
+
+### PROTzilla
+
+It can be imported and used anywhere within PROTzilla by `from protzilla.constants.logging import logger` and calling logger.debug(<msg>), logger.info(<msg>), logger.warning(<msg>), logger.error(<msg>), logger.critical(<msg>).
+
+The logger is defined and configured at the bottom of the file `logging.py` as `logger`; by default with level INFO. Therefore, all log-messages with severity INFO and higher will be output. As a consequence, debug-logging can (and to a degree should (readable to programmers after you)) be left in the code.
+
+###  UI
+
+The Django-logger also uses the `ProtzillaLoggingHandler`-Class. It's logging is specified in `ui/main/settings.py::LOGGING`.
+It, as well, is configured with level INFO.
