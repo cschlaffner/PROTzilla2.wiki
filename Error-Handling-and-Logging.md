@@ -36,7 +36,7 @@ Do not forget to test this behavior e.g. by asserting that certain keywords are 
 
 ## Console Logging
 
-PROTzilla provides a unified logger with identical formatting for the Django-Webserver logging as well as PRTzillas logging. The styling is defined by the `ProtzillaLoggingHandler`-Class defined in `protzilla/constants/logging`.
+PROTzilla provides a unified logger with identical formatting for the Django-Webserver logging as well as PROTzillas logging. The styling is defined by the `ProtzillaLoggingHandler`-Class defined in `protzilla/constants/logging`.
 
 ### PROTzilla
 
