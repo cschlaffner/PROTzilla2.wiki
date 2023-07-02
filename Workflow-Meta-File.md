@@ -120,4 +120,18 @@ By dynamic inputs it is meant when a specific fields are displayed based on the 
 
 This structure can be recursively repeated, since a parameter that is dynamically loaded can also have the type `categorical_dynamic` e.g. `param21` 
 
-
+## Named Outputs
+If named outputs have the key "sorted", the second dropdown with the outputs of the named step will appear sorted in the frontend.
+```
+"parameters": {
+          "param": {
+            "name": "param name",
+            "type": "named_output",
+            "sorted": true,
+            "default": [
+              null,
+              null
+            ]
+          },
+         }
+```
