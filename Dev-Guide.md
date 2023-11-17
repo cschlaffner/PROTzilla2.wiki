@@ -1,5 +1,3 @@
-This is a guide for developers starting to work on PROTzilla and will provide an overview of how to extend the application.
-
 # Project Structure
 PROTzilla is structured as follows:
 - [PROTzilla2/protzilla](./protzilla) package: contains all methods to perform calculations and generate plots. It can be used without the UI. You can find more information about each method in the corresponding docstring.
