@@ -31,22 +31,8 @@ Each run has a History, which holds the previous results. When `next` is called,
 ### History class
 The History is mainly responsible for knowing the chosen method, parameters, plots, output dataframe and specific outputs (e.g. dropouts or p-values) of all previous steps. Depending on the chosen storage mode, it returns the data from memory or disk when it is requested. It also holds the names users can attach to executed methods to use them in later calcuations.
 
-
-### How do the run, workflow, and history interact with one another?
-The directory `user_data/workflows` contains **workflow** templates. 
-They store the configuration of an analysis, which contains the order of steps and also their corresponding selected methods and parameters.
-A workflow can be shared among users for reproducible results. <br>
-When a user starts PROTzilla, they are asked to create a new **run** and select a workflow template.
-A Run object from `protzilla/run.py` will be created, and a new folder with the name of the run will be generated in `user_data/runs`.
-The selected workflow will be copied into the run directory and will be the `workflow_config` of this run. <br>
-The run will follow the steps listed in the `workflow_config` and selected methods and parameter values as default. 
-If no default methods or parameters are selected within `workflow_config`, default values from `workflow_meta.json` will be used. <br>
-The **history** contains the outputs of steps that have already been executed. If the user chooses to return to the previous step and presses the back button, the previous step will be loaded from history.
-
 > [!WARNING]
 > never delete the `hello123` run as for some reason the tests on github will fail then. We tried to identify the problem but our best solution was to just leave `hello123` where it was.
-
-
 
 ### Workflow Meta File
 The workflow meta file contains all the needed metainformation for each of the implemented methods in PROTzilla. A method's position in the JSON hierarchy determines its location (`section > step > method`). Also other information such as the name, description and parameters of the method are specified on this file. It is a key file to then build PROTzilla's frontend. 
