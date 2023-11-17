@@ -1,4 +1,3 @@
-# Project Structure
 PROTzilla is structured as follows:
 - [PROTzilla2/protzilla](./protzilla) package: contains all methods to perform calculations and generate plots. It can be used without the UI. You can find more information about each method in the corresponding docstring.
 -  [PROTzilla2/protzilla/constants/workflow_meta.json](./protzilla/constants/workflow_meta.json): contains the metadata of all available methods in PROTzilla. 
@@ -9,7 +8,7 @@ PROTzilla is structured as follows:
 - [PROTzilla2/user_data](./user_data): contains all data produced by the user, including the user's workflows and the processed data and plots produced by a run. For each run a new folder is created
 
 
-## Concept of a Workflow and Workflow Structure
+# Concept of a Workflow and Workflow Structure
 A workflow serves as a blueprint for a run, containing all the necessary statistical methods, visualizations, and their respective parameters used to analyse protein data. This blueprints can be reused by scientists to get reproducible results. 
 
 A workflow in protzilla is organized in four **sections** "importing", "data_preprocessing", "data_analysis" and "data_integration". Each section is divided into **steps**, which are groups of similar **methods** that can be added to the workflow. Also, methods can have **parameters**.
@@ -19,21 +18,21 @@ All implemented methods are listed in `protzilla/constants/workflow_meta.json` f
 > remember the hierarchy `section > step > method > parameter`
 <!--how to create a workflow?-->
 
-## Run class
+# Run class
 On the class side, the Run deals with being able to continue runs and starting new ones.
 On the instance side, the Run deals with making calculations by calling methods that return a dataframe and other outputs in a dict (importing, data preprocessing) or just a dict of outputs (data analysis, data integration). It also creates plots that belong to another step (preprocessing) or are a step on their own (analysis, integration) and exports them.
 Workflow manipulation is also handled in the Run. The run class is responsible for knowing the configuration of the run's workflow and the current location.
 Each run has a History, which holds the previous results. When `next` is called, another step is added to the history.
 
 
-## History class
+# History class
 The History is mainly responsible for knowing the chosen method, parameters, plots, output dataframe and specific outputs (e.g. dropouts or p-values) of all previous steps. Depending on the chosen storage mode, it returns the data from memory or disk when it is requested. It also holds the names users can attach to executed methods to use them in later calcuations.
 
 
-## Workflow Meta File
+# Workflow Meta File
 The workflow meta file contains all the needed metainformation for each of the implemented methods in PROTzilla. A method's position in the JSON hierarchy determines its location (`section > step > method`). Also other information such as the name, description and parameters of the method are specified on this file. It is a key file to then build PROTzilla's frontend. 
 
-### Method parameters specification
+## Method parameters specification
 The parameters for each method can be specified in the form of a dict in the `protzilla/constants/workflow_meta.json` file. To each parameter a name, a type and a default are assigned. Then depending on the type of the parameter also other information needs to be specified in the workflow meta file, that will then affect how the input parameter fields in the frontend are built. 
 
 # The runner
