@@ -32,6 +32,11 @@ returns a list of available runs as string
 ### run_disk_path
 returns a Path of the current run, if the current run is actually named.
 
+### current_messages
+
+### current_plots
+
+### current_outputs
 
 ## `StepManager` object
 
