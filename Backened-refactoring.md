@@ -11,7 +11,7 @@ This is the blank slate for any step, specific steps inherit from this
 this encapsulates all the disk operations like writing and reading. is used in the `Run` class
 
 
-## `run` object
+## `Run` object
 ### step_add(..)
 adds a step to the run, more specifically to the StepManager instance of the run
 
