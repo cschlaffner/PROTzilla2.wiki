@@ -72,7 +72,7 @@ The new frontend consists of the following views:
 * next_ (not working (easy to fix))
 * back (not working (easy to fix))
 
-The following views still need to be added to the frontend. All of them are not working:
+The following views still need to be added to the new frontend. All of them are not working:
 * navigate
 * add
 * delete_step
@@ -87,3 +87,14 @@ The following views still need to be added to the frontend. All of them are not 
 * tables
 * tables_content
 * protein_graph
+
+### More granular Run related tasks
+
+- [ ] Get current step messages. (Needed for details view)
+- [ ] Get current plots. (Needed for details view)
+- [ ] Get current outputs. (Needed for details view)
+- [ ] Get and display history. (Needed for details view)
+- [ ] Get result_df. (Needed for details view)
+- [ ] Get and display sidebar. (Needed for details view)
+- [ ] Check if run is at last step. (Needed for details view)
+- [ ] 
