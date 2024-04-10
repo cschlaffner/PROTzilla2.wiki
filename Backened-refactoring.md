@@ -81,7 +81,6 @@ The following views still need to be added to the new frontend. All of them are 
 * plot
 * add_name
 * results_exist_json
-* all_button_parameters
 * outputs_of_step
 * download_plots
 * tables
@@ -97,4 +96,7 @@ The following views still need to be added to the new frontend. All of them are 
 - [ ] Get result_df. (Needed for details view)
 - [ ] Get and display sidebar. (Needed for details view)
 - [ ] Check if run is at last step. (Needed for details view)
-- [ ] 
+- [ ] Export the current workflow. (Needed for export workflow view)
+- [ ] Create plot for current steps. (Needed for plot view)
+- [ ] Set name to the results of a step (output). (Needed for add_name view)
+- [ ] Export plots. (Needed for download_plots)
