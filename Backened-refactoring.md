@@ -1,3 +1,17 @@
+# general new architecture
+## `Run` - run_v2.py
+this handles high-level run operations, like calculation and is the interface for the `views.py` file. is used in the `Run` class
+
+## `StepManager` - steps.py
+
+## `Step` - steps.py
+This is the blank slate for any step, specific steps inherit from this
+
+## `DiskOperator` - disk_operator.py
+this encapsulates all the disk operations like writing and reading. is used in the `Run` class
+
+## 
+
 # `run` object
 ## step_add(..)
 adds a step to the run, more specifically to the StepManager instance of the run
