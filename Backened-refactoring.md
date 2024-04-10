@@ -1,5 +1,6 @@
 ## general new architecture
 Generally, in the folder `protzilla/`
+To start, instead of going to `127.0.0.1/runs` please go to  `127.0.0.1/runs_v2`
 ### `Run` - run_v2.py
 this handles high-level run operations, like calculation and is the interface for the `views.py` file. is used in the `Run` class
 
