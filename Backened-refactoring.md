@@ -55,3 +55,30 @@ handles adding a step to the stepmanager
 
 ### remove_step(..)
 removes a step
+
+## What we still need to do to get the frontend in combination with the backend running
+
+The new frontend consists of the following views:
+* index (working)
+* detail (not working)
+* change_method (not working, should be fixed last)
+* create (working)
+* continue_ (not working (easy to fix))
+* next_ (not working (easy to fix))
+* back (not working (easy to fix))
+
+The following views still need to be added to the frontend. All of them are not working:
+* navigate
+* add
+* delete_step
+* export_workflow
+* calculate
+* plot
+* add_name
+* results_exist_json
+* all_button_parameters
+* outputs_of_step
+* download_plots
+* tables
+* tables_content
+* protein_graph
