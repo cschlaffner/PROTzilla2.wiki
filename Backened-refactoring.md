@@ -93,7 +93,7 @@ The following views still need to be added to the new frontend. All of them are 
 - [ ] Get current step messages. (Needed for details view)
 - [ ] Get current plots. (Needed for details view)
 - [ ] Get current outputs. (Needed for details view)
-- [ ] Get and display history. (Needed for details view)
+- [X] Get and display history. (Needed for details view)
 - [ ] Get result_df. (Needed for details view)
 - [X] Get and display sidebar. (Needed for details view)
 - [X] Check if run is at last step. (Needed for details view)
