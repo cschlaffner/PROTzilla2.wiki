@@ -5,6 +5,7 @@
 - PowerShell or CMD with access to Git
 - Python version 3.11 and above
 - Desktop development with C++ (Download from [Visual Studio C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/))
+  - Visual Studio C++ 14.0 and above
 - Anaconda
   > Note: If Anaconda is not installed, the installation script for PROTzilla will automatically install Miniconda 3.
 
