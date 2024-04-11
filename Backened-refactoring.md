@@ -95,7 +95,7 @@ The following views still need to be added to the new frontend. All of them are 
 - [ ] Get and display history. (Needed for details view)
 - [ ] Get result_df. (Needed for details view)
 - [X] Get and display sidebar. (Needed for details view)
-- [ ] Check if run is at last step. (Needed for details view)
+- [X] Check if run is at last step. (Needed for details view)
 - [ ] Export the current workflow. (Needed for export workflow view)
 - [ ] Create plot for current steps. (Needed for plot view)
 - [ ] Set name to the results of a step (output). (Needed for add_name view)
