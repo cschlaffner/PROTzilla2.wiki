@@ -56,7 +56,7 @@
 
 ## Requirements
 
-- Bash
+- Terminal with Bash
 - Python version 3.11 and above
 - Anaconda
   > Note: If Anaconda is not installed, the installation script for PROTzilla will automatically install Miniconda 3.
