@@ -51,3 +51,30 @@
 5. **Access PROTzilla:**
    - After successful installation, start PROTzilla by opening http://127.0.0.1:8000 in your preferred web browser.
 
+# How to Install PROTzilla on Linux/macOS
+
+## Installation Steps
+
+1. **Clone the Repository:**
+   - Open Terminal and clone the git repository locally.
+     ```
+     git clone https://github.com/cschlaffner/PROTzilla2.git
+     ```
+
+2. **Navigate to Repository:**
+   - Once the repository is cloned, navigate to the location of PROTzilla using the `cd` command.
+     ```
+     cd PROTzilla2
+     ```
+
+3. **Run Installation Script:**
+   - Execute the installation script by running the following command.
+     ```
+     run_protzilla.sh
+     ```
+
+4. **Wait for Installation Completion:**
+   - Allow the script to finish installing all the required files and dependencies.
+
+5. **Access PROTzilla:**
+   - After successful installation, start PROTzilla by opening http://127.0.0.1:8000 in your preferred web browser.
