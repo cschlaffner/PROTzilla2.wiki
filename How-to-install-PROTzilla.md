@@ -47,10 +47,24 @@
      ```
 
 4. **Wait for Installation Completion:**
-   - Allow the script to finish installing all the required files and dependencies.
+   - Allow the script to finish installing all the required files and dependencies. If you start PROTzilla for the first time you might need to restart the script after miniconda installation.
 
 5. **Access PROTzilla:**
    - After successful installation, start PROTzilla by opening http://127.0.0.1:8000 in your preferred web browser.
+
+
+## Possible error that may occur during installation on Windows
+
+On some devices it is possible to get the following error:
+
+ <p align="center"><img src="https://github.com/cschlaffner/PROTzilla2/blob/main/docs/images/failed%20building%20wheel%20for%20parmed.png" width="1000"></p>
+
+If this error occurs, you can follow the [link](https://visualstudio.microsoft.com/de/visual-cpp-build-tools/) shown in the output and download the build tools. Then try again. 
+
+
+If this does not work, try entering the following commands in the command line:
+`conda install -c conda-forge parmed` or `conda update -c conda-forge parmed` 
+
 
 # How to Install PROTzilla on Linux/macOS
 
@@ -86,3 +100,6 @@
 
 5. **Access PROTzilla:**
    - After successful installation, start PROTzilla by opening http://127.0.0.1:8000 in your preferred web browser.
+
+
+
