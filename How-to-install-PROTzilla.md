@@ -1,25 +1,53 @@
-# Windows
+# How to Install PROTzilla on Windows
 
 ## Requirements
 
-* PowerShell/CMD with access to Git
-* Python version 3.11 and above
-* Desktop development with C++ (https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-    * Visual Studio C++ 14.0 and above
-* Anaconda
-  > If you don't have Ananconda installed, then the installation skript for PROTzilla will install Miniconda 3 automatically.
+- PowerShell or CMD with access to Git
+- Python version 3.11 and above
+- Desktop development with C++ (Download from [Visual Studio C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/))
+- Anaconda
+  > Note: If Anaconda is not installed, the installation script for PROTzilla will automatically install Miniconda 3.
 
-## Installation
+## Installation Steps
 
-* Download the git repository and extract the files into a folder
-  * ![image](https://github.com/cschlaffner/PROTzilla2/assets/82659152/4d0d19d0-db69-4b7e-be9d-0cf6789fa80c)
-* Open run_protzilla.bat, and it should start installing PROTzilla
-* Once the script has finished installing all the required files and dependencies, you can start PROTzilla by opening http://127.0.0.1.8000 in the browser 
+1. **Download and Extract Repository:**
+   - Download the git repository from [PROTzilla GitHub page](https://github.com/cschlaffner/PROTzilla2) and extract the files into a folder.
 
-### Using Windows PowerShell
-* Start windows PowerShell (PowerShell) and clone the git repo locally.
-  * `git clone https://github.com/cschlaffner/PROTzilla2.git`
-* Once the repo is cloned, navigate to the location of PROTzilla and run the installation script
-  * `.\run_protzilla.bat` 
-* Once the script has finished installing all the required files and dependencies, you can start PROTzilla by opening http://127.0.0.1.8000 in the browser 
+2. **Run Installation Script:**
+   - Locate and open `run_protzilla.bat`.
+
+3. **Execute Installation Script:**
+   - Run the script, which will initiate the installation process for PROTzilla.
+
+4. **Wait for Installation Completion:**
+   - Allow the script to finish installing all the required files and dependencies.
+
+5. **Access PROTzilla:**
+   - Once the installation is complete, you can start PROTzilla by opening http://127.0.0.1:8000 in your web browser.
+
+## Installation via Windows PowerShell
+
+1. **Clone the Repository:**
+   - Open Windows PowerShell and clone the git repository locally.
+     ```
+     git clone https://github.com/cschlaffner/PROTzilla2.git
+     ```
+
+2. **Navigate to Repository:**
+   - Once the repository is cloned, navigate to the location of PROTzilla using the `cd` command.
+     ```
+     cd PROTzilla2
+     ```
+
+3. **Run Installation Script:**
+   - Execute the installation script by running the following command.
+     ```
+     .\run_protzilla.bat
+     ```
+
+4. **Wait for Installation Completion:**
+   - Allow the script to finish installing all the required files and dependencies.
+
+5. **Access PROTzilla:**
+   - After successful installation, start PROTzilla by opening http://127.0.0.1:8000 in your preferred web browser.
 
