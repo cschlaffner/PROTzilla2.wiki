@@ -94,7 +94,7 @@ The following views still need to be added to the new frontend. All of them are 
 - [X] Get current plots. (Needed for details view)
 - [ ] Get current outputs. (Needed for details view)
 - [X] Get and display history. (Needed for details view)
-- [ ] Get result_df. (Needed for details view)
+- [X] Get result_df. (No longer needed, was replaced with finished attribute in Step) 
 - [X] Get and display sidebar. (Needed for details view)
 - [X] Check if run is at last step. (Needed for details view)
 - [ ] Export the current workflow. (Needed for export workflow view)
