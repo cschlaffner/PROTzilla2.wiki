@@ -100,4 +100,4 @@ The following views still need to be added to the new frontend. All of them are 
 - [ ] Export the current workflow. (Needed for export workflow view)
 - [ ] Create plot for current steps. (Needed for plot view)
 - [ ] Set name to the results of a step (output). (Needed for add_name view)
-- [ ] Export plots. (Needed for download_plots)
+- [X] Export plots. (Needed for download_plots)
