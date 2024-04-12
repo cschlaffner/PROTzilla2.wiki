@@ -90,8 +90,8 @@ The following views still need to be added to the new frontend. All of them are 
 ### More granular Run related tasks
 (Please also check the box if you work on task, so others can see which task is still free)
 
-- [ ] Get current step messages. (Needed for details view)
-- [ ] Get current plots. (Needed for details view)
+- [X] Get current step messages. (Needed for details view)
+- [X] Get current plots. (Needed for details view)
 - [ ] Get current outputs. (Needed for details view)
 - [X] Get and display history. (Needed for details view)
 - [ ] Get result_df. (Needed for details view)
