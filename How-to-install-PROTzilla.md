@@ -65,6 +65,7 @@ If this error occurs, you can follow the [link](https://visualstudio.microsoft.c
 If this does not work, try entering the following commands in the command line:
 `conda install -c conda-forge parmed` or `conda update -c conda-forge parmed` 
 
+As an alternative to installing PROTzilla on Windows, it is also possible to install the Windows Subsystem for Linux (WSL) and then set up PROTzilla via Linux. 
 
 # How to Install PROTzilla on Linux/macOS
 
