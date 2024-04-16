@@ -64,40 +64,19 @@ removes a step
 ## What we still need to do to get the frontend in combination with the backend running
 
 The new frontend consists of the following views:
-* index (working)
-* detail (not working)
-* change_method (not working, should be fixed last)
-* create (working)
-* continue_ (not working (easy to fix))
-* next_ (not working (easy to fix))
-* back (not working (easy to fix))
+* change_method (not tested)
+* continue_ (dataframe mode)
 
 The following views still need to be added to the new frontend. All of them are not working:
 * navigate
-* add
-* delete_step
 * export_workflow
-* calculate
 * plot
-* add_name
-* results_exist_json
 * outputs_of_step
 * download_plots
-* tables
-* tables_content
-* protein_graph
 
 ### More granular Run related tasks
 (Please also check the box if you work on task, so others can see which task is still free)
 
-- [X] Get current step messages. (Needed for details view)
-- [X] Get current plots. (Needed for details view)
-- [ ] Get current outputs. (Needed for details view)
-- [X] Get and display history. (Needed for details view)
-- [X] Get result_df. (No longer needed, was replaced with finished attribute in Step) 
-- [X] Get and display sidebar. (Needed for details view)
-- [X] Check if run is at last step. (Needed for details view)
 - [ ] Export the current workflow. (Needed for export workflow view)
 - [ ] Create plot for current steps. (Needed for plot view)
-- [ ] Set name to the results of a step (output). (Needed for add_name view)
-- [X] Export plots. (Needed for download_plots)
+
