@@ -79,4 +79,18 @@ The following views still need to be added to the new frontend. All of them are 
 
 - [ ] Export the current workflow. (Needed for export workflow view)
 - [ ] Create plot for current steps. (Needed for plot view)
+- [ ] refactir the form submit() method to remove redundancy
+# How to add a new step
 
+1. Identify the method you want to add (via location_mapping.py)
+2. Find the corresponding file to add it into in protzilla/methods/
+3. Add the Method class
+- name, step, method_description
+- parameter_names and output_names for validating the input when calling the actual method and for making sure the output is good (meaning the method has worked correctly and results are fine)
++ method(): this is a method that just calls the actual method, nothing to do here really except implement it
++ get_input_dataframe(): this is for gathering the dataframes the method requires from previous steps
+IMPORTANT: for getting the outputs of previous steps, ALWAYS use the method get_step_output() of the StepManager
+4. Add the MethodForm class in the corresponding file in ui/runs_v2/forms/
+- add the parameters by setting a class variable with the same name of the parameter (IMPORTANT) 
+5. test it
+6. DONE :) 
