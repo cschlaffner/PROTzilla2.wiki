@@ -13,20 +13,19 @@
 
 1. **Download and Extract Repository:**
    - Download the git repository from [PROTzilla GitHub page](https://github.com/cschlaffner/PROTzilla2) and extract the files into a folder.
+<p align="center"><img src="https://github.com/cschlaffner/PROTzilla2/blob/main/docs/images/Download_repo.png" width="1000"></p>
+
 
 2. **Run Installation Script:**
-   - Locate and open `run_protzilla.bat`.
+   - Locate and execute `run_protzilla.bat`.
 
-3. **Execute Installation Script:**
-   - Run the script, which will initiate the installation process for PROTzilla.
-
-4. **Wait for Installation Completion:**
+3. **Wait for Installation Completion:**
    - Allow the script to finish installing all the required files and dependencies.
 
-5. **Access PROTzilla:**
+4. **Access PROTzilla:**
    - Once the installation is complete, you can start PROTzilla by opening http://127.0.0.1:8000 in your web browser.
 
-## Installation via Windows PowerShell
+## Alternative: Installation via Windows PowerShell
 
 1. **Clone the Repository:**
    - Open Windows PowerShell and clone the git repository locally.
