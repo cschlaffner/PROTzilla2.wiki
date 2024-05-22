@@ -58,7 +58,7 @@ Note: The first time you run this command, it may take a few minutes to complete
 
 Once the build and startup process is complete, you should be able to access the PROTzilla2 application in your web browser:
 
-- Open your browser and go to [http://localhost:8000/runs_v2/](http://localhost:8000/runs_v2/)
+- Open your browser and go to [http://localhost:8000/runs](http://localhost:8000/runs)
 
 You should see the PROTzilla2 application running as expected.
 
