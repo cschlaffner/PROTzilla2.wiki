@@ -15,17 +15,11 @@ Follow the installation instructions for your operating system.
 ![Picture4](https://github.com/cschlaffner/PROTzilla2/assets/82659152/221eba6a-d67d-43b7-9ba0-22d6ab112282)
 
 ### 2. Run Installation Script
-   - Locate and execute `run_protzilla_docker.bat`.
+   - Locate and execute `run_protzilla_docker.bat` for Windows and ´run_protzilla_docker.sh´ for Linux based systems.
    - Once the installation is completed, PROTzilla should start automatically in your default browser.
 
 
 Note: The first time you run this skript, it may take a few minutes to complete as it downloads and builds all necessary components.
-
-### 3. Access the Application
-
-Once the build and startup process is complete, you should be able to access the PROTzilla2 application in your web browser:
-
-- Open your browser and go to [http://localhost:8000/runs_v2/](http://localhost:8000/runs_v2/)
 
 ## Alternative installation using Git
 
