@@ -10,12 +10,12 @@ Follow the installation instructions for your operating system.
 
 ## Installation using executable
 
-### 1. Download and Extract Repository
+### Download and Extract Repository
    - Download the git repository from [PROTzilla GitHub page](https://github.com/cschlaffner/PROTzilla2/tree/make-runnable-in-docker) and extract the files into a folder.
 ![Picture5](https://github.com/cschlaffner/PROTzilla2/assets/82659152/a19a966d-8ed4-4aed-bc1d-9b7cc6594c6d)
 
 
-### 2. Run Installation Script
+### Run Installation Script
    - Locate and execute `run_protzilla_docker.bat` for **Windows** and `run_protzilla_docker.sh` for **Mac and Linux based systems**.
 
 Note: The first time you run this script, it may take a few minutes to complete as it downloads and builds all necessary components.
@@ -26,7 +26,7 @@ Note: If the PROTzilla page doesn't load, then try refreshing and then it should
 
 ## Alternative installation using Git
 
-### 1. Clone the Repository
+### Clone the Repository
 
 1. Open a terminal (or command prompt) and clone the repository from GitHub. Make sure to clone the branch specified:
 
@@ -40,7 +40,7 @@ git clone -b make-runnable-in-docker https://github.com/cschlaffner/PROTzilla2.g
 cd PROTzilla2
 ```
 
-### 2. Build and Run the Docker Container
+### Build and Run the Docker Container
 
 1. In the terminal, execute the following command to build and run the Docker container:
 
@@ -54,7 +54,7 @@ docker-compose up --build
 
 Note: The first time you run this command, it may take a few minutes to complete as it downloads and builds all necessary components.
 
-### 3. Access the Application
+### Access the Application
 
 Once the build and startup process is complete, you should be able to access the PROTzilla2 application in your web browser:
 
