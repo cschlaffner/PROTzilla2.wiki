@@ -31,7 +31,7 @@ Note: If the PROTzilla page doesn't load, then try refreshing and then it should
 1. Open a terminal (or command prompt) and clone the repository from GitHub. Make sure to clone the branch specified:
 
 ```bash
-git clone -b make-runnable-in-docker https://github.com/cschlaffner/PROTzilla2.git
+git clone -b dev https://github.com/cschlaffner/PROTzilla2.git
 ```
 
 2. Change directory to the cloned repository:
