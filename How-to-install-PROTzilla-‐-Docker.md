@@ -22,7 +22,7 @@ Note: The first time you run this script, it may take a few minutes to complete 
 
    - Once the installation is completed, PROTzilla should start automatically in your default browser.
 
-Note: If the PROTzilla page doesn't load, then try refreshing and then it should work.
+Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then try refreshing and then it should work.
 
 ## Alternative installation using Git
 
