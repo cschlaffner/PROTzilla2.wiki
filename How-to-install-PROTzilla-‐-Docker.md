@@ -15,7 +15,7 @@ Follow the installation instructions for your operating system.
 ![Picture4](https://github.com/cschlaffner/PROTzilla2/assets/82659152/221eba6a-d67d-43b7-9ba0-22d6ab112282)
 
 ### 2. Run Installation Script
-   - Locate and execute `run_protzilla_docker.sh`.
+   - Locate and execute `run_protzilla_docker.bat`.
 
 Note: The first time you run this skript, it may take a few minutes to complete as it downloads and builds all necessary components.
 
