@@ -19,6 +19,12 @@ Follow the installation instructions for your operating system.
 
 Note: The first time you run this skript, it may take a few minutes to complete as it downloads and builds all necessary components.
 
+### 3. Access the Application
+
+Once the build and startup process is complete, you should be able to access the PROTzilla2 application in your web browser:
+
+- Open your browser and go to [http://localhost:8000/runs_v2/](http://localhost:8000/runs_v2/)
+
 ## Alternative installation using Git
 
 ### 1. Clone the Repository
@@ -49,7 +55,7 @@ docker-compose up --build
 
 Note: The first time you run this command, it may take a few minutes to complete as it downloads and builds all necessary components.
 
-## 4. Access the Application
+### 3. Access the Application
 
 Once the build and startup process is complete, you should be able to access the PROTzilla2 application in your web browser:
 
@@ -63,8 +69,3 @@ You should see the PROTzilla2 application running as expected.
 - **Docker Not Found**: If you get a "command not found" error for Docker or docker-compose, ensure Docker is properly installed and added to your system's PATH.
 - **Port Conflicts**: If port 8000 is already in use, you may need to modify the `docker-compose.yml` file to use a different port.
 - **Permission Issues**: On some systems, you may need to run Docker commands with `sudo`.
-
-## Conclusion
-
-Please verify that the application works as expected on your setup. If you encounter any issues, feel free to reach out for assistance. Your feedback will help ensure that the Docker setup works smoothly for everyone. Thank you for your cooperation!
-```
