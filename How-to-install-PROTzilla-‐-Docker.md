@@ -16,11 +16,12 @@ Follow the installation instructions for your operating system.
 
 ### 2. Run Installation Script
    - Locate and execute `run_protzilla_docker.bat` for Windows and `run_protzilla_docker.sh` for Mac and Linux based systems.
+
+Note: The first time you run this script, it may take a few minutes to complete as it downloads and builds all necessary components.
+
    - Once the installation is completed, PROTzilla should start automatically in your default browser.
 
 Note: If the PROTzilla page doesn't load, then try refreshing and then it should work.
-
-Note: The first time you run this script, it may take a few minutes to complete as it downloads and builds all necessary components.
 
 ## Alternative installation using Git
 
