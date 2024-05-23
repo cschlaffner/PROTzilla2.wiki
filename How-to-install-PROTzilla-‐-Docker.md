@@ -25,7 +25,7 @@ Note: The first time you run this script, it may take a few minutes to complete 
 
 Note: If the PROTzilla page doesn't load immediately, wait a few seconds and then try refreshing the page. It should load properly.
 
-###How to Stop PROTzilla
+### How to Stop PROTzilla
 
 You can stop PROTzilla using Docker's GUI (Graphical User Interface). Follow these steps:
 
