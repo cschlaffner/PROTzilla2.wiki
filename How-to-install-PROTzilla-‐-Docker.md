@@ -41,7 +41,7 @@ Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then tr
 ![image](https://github.com/cschlaffner/PROTzilla2/assets/82659152/67bdcf18-6ac8-4cf9-9da8-c6bb933018f3)
 
     
-  - Then click on the start button, on the PROTzilla instance. It should start PROTzilla instance automatically.
+  - Then click on the start button, on the PROTzilla instance and then wait for few seconds.
 
 ![Picture3](https://github.com/cschlaffner/PROTzilla2/assets/82659152/c552ec65-d401-4f43-8c72-5177bf1d4c24)
 
