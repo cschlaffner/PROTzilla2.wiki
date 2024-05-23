@@ -29,11 +29,24 @@ Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then tr
    - You can stop PROTzilla using Dockers GUI (Graphical User Interface). For that open Docker desktop.
 ![image](https://github.com/cschlaffner/PROTzilla2/assets/82659152/c9426f64-2a5d-485b-8979-31ae2ffffb88)
 
-   - Then click on the stop button, in the PROTzilla instance.
+   - Then click on the stop button, on the PROTzilla instance.
 ![Picture2](https://github.com/cschlaffner/PROTzilla2/assets/82659152/05721445-1cf4-495c-81f4-1b28c27693bf)
 
 ### How to start PROTzilla after the initial installation
-   You can start PROTzilla by running the same script as above or you can do this by using the graphical user interface of Docker
+   You can start PROTzilla by running the same script as above, or you can do this by using the GUI of Docker
+
+#### Starting PROTzilla using Docker GUI
+   - Open Docker Desktop.
+
+![image](https://github.com/cschlaffner/PROTzilla2/assets/82659152/67bdcf18-6ac8-4cf9-9da8-c6bb933018f3)
+
+    
+  - Then click on the start button, on the PROTzilla instance. It should start PROTzilla instance automatically.
+
+![Picture3](https://github.com/cschlaffner/PROTzilla2/assets/82659152/c552ec65-d401-4f43-8c72-5177bf1d4c24)
+
+  - Once it has been started, you can open PROTzilla by opening [http://localhost:8000/runs](http://localhost:8000/runs) in your browser. 
+
 
 ## Alternative installation using Git
 
