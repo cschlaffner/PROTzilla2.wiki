@@ -14,6 +14,7 @@ Follow the installation instructions for your operating system.
    - Download the git repository from [PROTzilla GitHub page](https://github.com/cschlaffner/PROTzilla2/tree/dev) and extract the files into a folder.
 ![Picture5](https://github.com/cschlaffner/PROTzilla2/assets/82659152/a19a966d-8ed4-4aed-bc1d-9b7cc6594c6d)
 
+Note: Docker installation works only on the dev branch in GitHub.
 
 ### Run Installation Script
    - Locate and execute `run_protzilla_docker.bat` for **Windows** and `run_protzilla_docker.sh` for **Mac and Linux based systems**.
