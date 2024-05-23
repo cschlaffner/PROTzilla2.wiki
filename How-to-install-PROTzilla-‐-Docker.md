@@ -11,7 +11,7 @@ Follow the installation instructions for your operating system.
 ## Installation using executable
 
 ### Download and Extract Repository
-   - Download the git repository from [PROTzilla GitHub page](https://github.com/cschlaffner/PROTzilla2/tree/make-runnable-in-docker) and extract the files into a folder.
+   - Download the git repository from [PROTzilla GitHub page](https://github.com/cschlaffner/PROTzilla2/tree/dev) and extract the files into a folder.
 ![Picture5](https://github.com/cschlaffner/PROTzilla2/assets/82659152/a19a966d-8ed4-4aed-bc1d-9b7cc6594c6d)
 
 
