@@ -47,6 +47,7 @@ Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then tr
 
   - Once it has been started, you can open PROTzilla by opening [http://localhost:8000/runs](http://localhost:8000/runs) in your browser. 
 
+Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then try refreshing and then it should work.
 
 ## Alternative installation using Git
 
