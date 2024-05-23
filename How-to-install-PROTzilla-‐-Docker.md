@@ -23,31 +23,34 @@ Note: The first time you run this script, it may take a few minutes to complete 
 
    - Once the installation is completed, PROTzilla should start automatically in your default browser.
 
-Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then try refreshing and then it should work.
+Note: If the PROTzilla page doesn't load immediately, wait a few seconds and then try refreshing the page. It should load properly.
 
-### How to stop PROTzilla
-   - You can stop PROTzilla using Dockers GUI (Graphical User Interface). For that open Docker desktop.
+###How to Stop PROTzilla
+
+You can stop PROTzilla using Docker's GUI (Graphical User Interface). Follow these steps:
+
+   - Open Docker Desktop.
 ![image](https://github.com/cschlaffner/PROTzilla2/assets/82659152/c9426f64-2a5d-485b-8979-31ae2ffffb88)
 
-   - Then click on the stop button, on the PROTzilla instance.
+   - Click on the stop button for the PROTzilla instance.
 ![Picture2](https://github.com/cschlaffner/PROTzilla2/assets/82659152/05721445-1cf4-495c-81f4-1b28c27693bf)
 
-### How to start PROTzilla after the initial installation
-   You can start PROTzilla by running the same script as above, or you can do this by using the GUI of Docker
+### How to Start PROTzilla After the Initial Installation
+   You can start PROTzilla by running the same script used during the initial installation or by using Docker's GUI.
 
-#### Starting PROTzilla using Docker GUI
+#### Starting PROTzilla Using Docker GUI
    - Open Docker Desktop.
 
 ![image](https://github.com/cschlaffner/PROTzilla2/assets/82659152/67bdcf18-6ac8-4cf9-9da8-c6bb933018f3)
 
     
-  - Then click on the start button, on the PROTzilla instance and then wait for few seconds.
+  - Click on the start button for the PROTzilla instance and wait for a few seconds.
 
 ![Picture3](https://github.com/cschlaffner/PROTzilla2/assets/82659152/c552ec65-d401-4f43-8c72-5177bf1d4c24)
 
-  - Once it has been started, you can open PROTzilla by opening [http://localhost:8000/runs](http://localhost:8000/runs) in your browser. 
+  - Once it has started, you can access PROTzilla by opening [http://localhost:8000/runs](http://localhost:8000/runs) in your browser. 
 
-Note: If the PROTzilla page doesn't load, try waiting for a few seconds, then try refreshing and then it should work.
+Note: If the PROTzilla page doesn't load immediately, wait a few seconds and then try refreshing the page. It should load properly.
 
 ## Alternative installation using Git
 
@@ -87,6 +90,7 @@ Once the build and startup process is complete, you should be able to access the
 
 You should see the PROTzilla2 application running as expected.
 
+Note: If the PROTzilla page doesn't load immediately, wait a few seconds and then try refreshing the page. It should load properly.
 
 ## Troubleshooting Tips
 
