@@ -4,7 +4,7 @@ They store the configuration of an analysis, which contains the order of steps a
 A workflow can be shared among users for reproducible results. <br>
 When a user starts PROTzilla, they are asked to create a new **run** and select a workflow template.
 A Run object from `protzilla/run.py` will be created, and a new folder with the name of the run will be generated in `user_data/runs`.
-The selected workflow will be copied into the run directory and will be the `workflow_config` of this run. <br>
-The run will follow the steps listed in the `workflow_config` and selected methods and parameter values as default. 
-If no default methods or parameters are selected within `workflow_config`, default values from `workflow_meta.json` will be used. <br>
-The **history** contains the outputs of steps that have already been executed. If the user chooses to return to the previous step and presses the back button, the previous step will be loaded from history.
+The selected workflow will be copied into the run directory and will be the `run.yaml` of this run. <br>
+The run will follow the steps listed in the `run.yaml` and selected methods and parameter values as default. 
+If no default methods or parameters are selected within `run.yaml`, default values from the django forms will be used. <br>
+The **StepManger** instance of a run contains all steps and the corresponding inputs and outputs of the run. The Run class itself wraps higher-level operations for easier access, and usually is the the interface through which we operate.
