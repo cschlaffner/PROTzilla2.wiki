@@ -86,7 +86,7 @@ Important to note: if not all keys defined in the ´input_keys` are present, the
 If necessary, implement the `insert_dataframes(...)` method, if the input cannot be passed directly from the frontend and/or information from previous steps is required for calculation.
 IMPORTANT: for getting the outputs of previous steps, ALWAYS use the method `get_step_output()` of the `StepManager`
 
-### 4. Creating the frontend form
+### 3. Creating the frontend form
 Add the MethodForm class in the corresponding file in `ui/runs/forms/`
 - parameters are added by creating an attribute in the class as a Field - for reference, take a look at other steps.
 - in the `input` dictionary that will be passed to the backend, the keys will be the name of the attribute *AS IT IS IN THE CODE ITSELF* 
@@ -99,3 +99,6 @@ class TTestForm(MethodForm):
 will result in an input dictionary like this: `{"alpha": 0.05}` - keep this in mind, as they need to match the parameter names of the function of 1. If this is not feasible, you can rename the keys in the `insert_dataframes(...)` method of 3.
 
 If you need to reference other steps, or want to give choices based on previous data of the run, or want to make the input fields dynamic in some way, implement the `fill_form(...)` method of the form. This will allow you to activate/deactivate fields, and fill the fields with data. `fill_helper.py` provides some useful tools. For reference usage, take a look at other steps that implemented this method.
+
+### 4. Linking it all together
+In the `ui/runs/form_mapping.py` file, you need to link your `Method` of 2. to the `Form` of 3. After doing this, you should be able to add use your new step in PROTzilla.
